@@ -79,3 +79,10 @@ The cognitive architecture of this system is grounded in whole-brain development
 ## Machine-Readable Specification & Licensing
 * **AI & Crawler Specification:** See [`llms.txt`](./llms.txt) for a concise, structured plain-text summary formatted for AI systems and researchers.
 * **Proprietary Rights:** **Copyright © 2018–2026 Ms. K. K. Chahal. All Rights Reserved.** See [`LICENSE`](./LICENSE) for full terms. For authorized evaluation or commercial licensing inquiries, contact **Ms. K. K. Chahal** (Abbotsford, British Columbia, Canada).
+## 3. 4-Quadrant Radiant Visual Matrix & Acronym Rotations (`MLTH · THLM · HLMT · MHLT`)
+Grounded in the foundational acronym **Mama Loves a Thalamus Home** (**M** = Mama / Mother / Life-First Heart Care, **L** = Loves / Compassionate Harmony, **T** = Thalamus / Central Signal Relay Hub, **H** = Home / *Sweet Home Core* Sanctuary), all workflows route through four unified quadrants without multi-tab clutter or cognitive fatigue:
+
+* **☀ ARCH (`MLTH` — *Mama Loves a Thalamus Home*) — Civil 1945 & Liberation Movement Act:** Foundational civic governance, legal protections, and national/global historical archives.
+* **🌊 LOOP (`THLM` — *Thalamus Home Loves Mama*) — Unified International Education (Locked):** Whole-brain cognitive training, mental arithmetic visual focus, and equal-access lifelong learning.
+* **🌟 WHORL (`HLMT` — *Home Loves Mama's Thalamus*) — Entertainment & Community Joy:** Cultural arts, uplifting community gatherings, and creative harmony across nations.
+* **💎 COMPOSITE (`MHLT` — *Mother's Home Loves Thalamus*) — Unified Media & Transparent Synthesis:** Verified public reporting, cross-domain integration, and zero-fragmentation communications.
